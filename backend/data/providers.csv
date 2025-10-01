@@ -1,0 +1,21 @@
+provider_id,first_name,last_name,org_name,specialty,npi,phone,address_line,city,state,postal_code
+P2000,ProviderFirst0,ProviderLast0,ProviderOrg0,Family Medicine,1000000000,555-02000,200 Health Ave,Metropolis,NY,10100
+P2001,ProviderFirst1,ProviderLast1,ProviderOrg1,Internal Medicine,1000000001,555-02001,201 Health Ave,Metropolis,NY,10101
+P2002,ProviderFirst2,ProviderLast2,ProviderOrg2,Pediatrics,1000000002,555-02002,202 Health Ave,Metropolis,NY,10102
+P2003,ProviderFirst3,ProviderLast3,ProviderOrg3,Cardiology,1000000003,555-02003,203 Health Ave,Metropolis,NY,10103
+P2004,ProviderFirst4,ProviderLast4,ProviderOrg4,Dermatology,1000000004,555-02004,204 Health Ave,Metropolis,NY,10104
+P2005,ProviderFirst5,ProviderLast5,ProviderOrg5,Orthopedics,1000000005,555-02005,205 Health Ave,Metropolis,NY,10105
+P2006,ProviderFirst6,ProviderLast6,ProviderOrg6,Family Medicine,1000000006,555-02006,206 Health Ave,Metropolis,NY,10106
+P2007,ProviderFirst7,ProviderLast7,ProviderOrg7,Internal Medicine,1000000007,555-02007,207 Health Ave,Metropolis,NY,10107
+P2008,ProviderFirst8,ProviderLast8,ProviderOrg8,Pediatrics,1000000008,555-02008,208 Health Ave,Metropolis,NY,10108
+P2009,ProviderFirst9,ProviderLast9,ProviderOrg9,Cardiology,1000000009,555-02009,209 Health Ave,Metropolis,NY,10109
+P2010,ProviderFirst10,ProviderLast10,ProviderOrg10,Dermatology,1000000010,555-02010,210 Health Ave,Metropolis,NY,10110
+P2011,ProviderFirst11,ProviderLast11,ProviderOrg11,Orthopedics,1000000011,555-02011,211 Health Ave,Metropolis,NY,10111
+P2012,ProviderFirst12,ProviderLast12,ProviderOrg12,Family Medicine,1000000012,555-02012,212 Health Ave,Metropolis,NY,10112
+P2013,ProviderFirst13,ProviderLast13,ProviderOrg13,Internal Medicine,1000000013,555-02013,213 Health Ave,Metropolis,NY,10113
+P2014,ProviderFirst14,ProviderLast14,ProviderOrg14,Pediatrics,1000000014,555-02014,214 Health Ave,Metropolis,NY,10114
+P2015,ProviderFirst15,ProviderLast15,ProviderOrg15,Cardiology,1000000015,555-02015,215 Health Ave,Metropolis,NY,10115
+P2016,ProviderFirst16,ProviderLast16,ProviderOrg16,Dermatology,1000000016,555-02016,216 Health Ave,Metropolis,NY,10116
+P2017,ProviderFirst17,ProviderLast17,ProviderOrg17,Orthopedics,1000000017,555-02017,217 Health Ave,Metropolis,NY,10117
+P2018,ProviderFirst18,ProviderLast18,ProviderOrg18,Family Medicine,1000000018,555-02018,218 Health Ave,Metropolis,NY,10118
+P2019,ProviderFirst19,ProviderLast19,ProviderOrg19,Internal Medicine,1000000019,555-02019,219 Health Ave,Metropolis,NY,10119

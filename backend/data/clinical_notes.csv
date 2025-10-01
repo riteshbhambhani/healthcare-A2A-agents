@@ -1,0 +1,21 @@
+note_id,member_id,provider_id,note_type,note_date,note_title,note_text
+N5000,M1000,P2000,history-and-physical,2025-02-01,History And Physical,US Core Clinical Note: history-and-physical. Member M1000 seen by provider P2000.
+N5001,M1001,P2005,discharge-summary,2025-02-11,Discharge Summary,US Core Clinical Note: discharge-summary. Member M1001 seen by provider P2005.
+N5002,M1002,P2010,progress-note,2025-02-21,Progress Note,US Core Clinical Note: progress-note. Member M1002 seen by provider P2010.
+N5003,M1003,P2015,consultation-note,2025-03-03,Consultation Note,US Core Clinical Note: consultation-note. Member M1003 seen by provider P2015.
+N5004,M1004,P2000,history-and-physical,2025-03-13,History And Physical,US Core Clinical Note: history-and-physical. Member M1004 seen by provider P2000.
+N5005,M1005,P2005,discharge-summary,2025-03-23,Discharge Summary,US Core Clinical Note: discharge-summary. Member M1005 seen by provider P2005.
+N5006,M1006,P2010,progress-note,2025-04-02,Progress Note,US Core Clinical Note: progress-note. Member M1006 seen by provider P2010.
+N5007,M1007,P2015,consultation-note,2025-04-12,Consultation Note,US Core Clinical Note: consultation-note. Member M1007 seen by provider P2015.
+N5008,M1008,P2000,history-and-physical,2025-04-22,History And Physical,US Core Clinical Note: history-and-physical. Member M1008 seen by provider P2000.
+N5009,M1009,P2005,discharge-summary,2025-05-02,Discharge Summary,US Core Clinical Note: discharge-summary. Member M1009 seen by provider P2005.
+N5010,M1010,P2010,progress-note,2025-05-12,Progress Note,US Core Clinical Note: progress-note. Member M1010 seen by provider P2010.
+N5011,M1011,P2015,consultation-note,2025-05-22,Consultation Note,US Core Clinical Note: consultation-note. Member M1011 seen by provider P2015.
+N5012,M1012,P2000,history-and-physical,2025-06-01,History And Physical,US Core Clinical Note: history-and-physical. Member M1012 seen by provider P2000.
+N5013,M1013,P2005,discharge-summary,2025-06-11,Discharge Summary,US Core Clinical Note: discharge-summary. Member M1013 seen by provider P2005.
+N5014,M1014,P2010,progress-note,2025-06-21,Progress Note,US Core Clinical Note: progress-note. Member M1014 seen by provider P2010.
+N5015,M1015,P2015,consultation-note,2025-07-01,Consultation Note,US Core Clinical Note: consultation-note. Member M1015 seen by provider P2015.
+N5016,M1016,P2000,history-and-physical,2025-07-11,History And Physical,US Core Clinical Note: history-and-physical. Member M1016 seen by provider P2000.
+N5017,M1017,P2005,discharge-summary,2025-07-21,Discharge Summary,US Core Clinical Note: discharge-summary. Member M1017 seen by provider P2005.
+N5018,M1018,P2010,progress-note,2025-07-31,Progress Note,US Core Clinical Note: progress-note. Member M1018 seen by provider P2010.
+N5019,M1019,P2015,consultation-note,2025-08-10,Consultation Note,US Core Clinical Note: consultation-note. Member M1019 seen by provider P2015.

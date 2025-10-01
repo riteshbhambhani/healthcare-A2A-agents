@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+openai
+langchain
+pydantic
+python-dotenv
+sse-starlette
+fastmcp

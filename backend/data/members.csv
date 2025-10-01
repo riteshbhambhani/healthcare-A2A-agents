@@ -1,0 +1,21 @@
+member_id,first_name,last_name,birth_date,gender,address_line,city,state,postal_code,phone
+M1000,MemberFirst0,MemberLast0,1980-01-01,male,100 Main St,Metropolis,NY,10000,555-01000
+M1001,MemberFirst1,MemberLast1,1980-10-27,female,101 Main St,Metropolis,NY,10001,555-01001
+M1002,MemberFirst2,MemberLast2,1981-08-23,other,102 Main St,Metropolis,NY,10002,555-01002
+M1003,MemberFirst3,MemberLast3,1982-06-19,male,103 Main St,Metropolis,NY,10003,555-01003
+M1004,MemberFirst4,MemberLast4,1983-04-15,female,104 Main St,Metropolis,NY,10004,555-01004
+M1005,MemberFirst5,MemberLast5,1984-02-09,other,105 Main St,Metropolis,NY,10005,555-01005
+M1006,MemberFirst6,MemberLast6,1984-12-05,male,106 Main St,Metropolis,NY,10006,555-01006
+M1007,MemberFirst7,MemberLast7,1985-10-01,female,107 Main St,Metropolis,NY,10007,555-01007
+M1008,MemberFirst8,MemberLast8,1986-07-28,other,108 Main St,Metropolis,NY,10008,555-01008
+M1009,MemberFirst9,MemberLast9,1987-05-24,male,109 Main St,Metropolis,NY,10009,555-01009
+M1010,MemberFirst10,MemberLast10,1988-03-19,female,110 Main St,Metropolis,NY,10010,555-01010
+M1011,MemberFirst11,MemberLast11,1989-01-13,other,111 Main St,Metropolis,NY,10011,555-01011
+M1012,MemberFirst12,MemberLast12,1989-11-09,male,112 Main St,Metropolis,NY,10012,555-01012
+M1013,MemberFirst13,MemberLast13,1990-09-05,female,113 Main St,Metropolis,NY,10013,555-01013
+M1014,MemberFirst14,MemberLast14,1991-07-02,other,114 Main St,Metropolis,NY,10014,555-01014
+M1015,MemberFirst15,MemberLast15,1992-04-27,male,115 Main St,Metropolis,NY,10015,555-01015
+M1016,MemberFirst16,MemberLast16,1993-02-21,female,116 Main St,Metropolis,NY,10016,555-01016
+M1017,MemberFirst17,MemberLast17,1993-12-18,other,117 Main St,Metropolis,NY,10017,555-01017
+M1018,MemberFirst18,MemberLast18,1994-10-14,male,118 Main St,Metropolis,NY,10018,555-01018
+M1019,MemberFirst19,MemberLast19,1995-08-10,female,119 Main St,Metropolis,NY,10019,555-01019

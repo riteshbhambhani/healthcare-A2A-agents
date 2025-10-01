@@ -1,0 +1,21 @@
+benefit_id,category_code,copay,coinsurance,limit_text
+B3000,PRIM,20,0.1,See plan details
+B3001,PRIM,25,0.2,See plan details
+B3002,PRIM,30,0.3,See plan details
+B3003,PRIM,35,0.15,See plan details
+B3004,PRIM,40,0.25,See plan details
+B3005,PRIM,20,0.1,See plan details
+B3006,PRIM,25,0.2,See plan details
+B3007,PRIM,30,0.3,See plan details
+B3008,PRIM,35,0.15,See plan details
+B3009,PRIM,40,0.25,See plan details
+B3010,PRIM,20,0.1,See plan details
+B3011,PRIM,25,0.2,See plan details
+B3012,PRIM,30,0.3,See plan details
+B3013,PRIM,35,0.15,See plan details
+B3014,PRIM,40,0.25,See plan details
+B3015,PRIM,20,0.1,See plan details
+B3016,PRIM,25,0.2,See plan details
+B3017,PRIM,30,0.3,See plan details
+B3018,PRIM,35,0.15,See plan details
+B3019,PRIM,40,0.25,See plan details

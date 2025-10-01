@@ -1,0 +1,56 @@
+# -----------------
+# Python / FastAPI
+# -----------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+*.log
+*.coverage
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+htmlcov/
+.tox/
+dist/
+build/
+.env
+.env.*
+.venv/
+venv/
+backend/db/app.db
+backend/logs/
+
+# -----------------
+# Node / React / Vite
+# -----------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Vite output
+frontend/dist/
+frontend/build/
+
+# Editor settings
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# -----------------
+# Misc
+# -----------------
+*.zip
