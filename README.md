@@ -1,163 +1,144 @@
-Healthcare Call Center Agent 
+Healthcare Call Center Agent
 
-An AI-powered healthcare call center assistant built with FastAPI, LangChain, SQLite, and React, designed to run locally (Mac Air M4, 24 GB RAM) but scalable to production.
-
-The assistant can handle member inquiries about benefits, claims, providers, and clinical notes using agent-to-agent (A2A) orchestration and FHIR-inspired synthetic data.
-It comes with a chat UI, session memory, metrics dashboard, and CSV-based data ingestion.
+An AI-powered healthcare call center assistant built with FastAPI, LangChain, SQLite, and React. The application simulates a call center workflow where members can inquire about benefits, claims, providers, and clinical notes. It uses agent-to-agent (A2A) orchestration with the Member agent acting as the orchestrator. All data is seeded from FHIR-inspired CSV files.
 
 Description
 
-This project simulates a healthcare call center agent:
+This project demonstrates a modular healthcare assistant system with the following features:
 
-5 domain-specific agents (Member, Claims, Benefits, Clinical Notes, Provider) communicating via A2A bus.
+Five domain-specific agents (Member, Claims, Benefits, Clinical Notes, Provider) communicating over an A2A bus.
 
-Member agent as orchestrator: routes queries and aggregates results.
+The Member agent acts as the orchestrator, routing queries to other agents.
 
-Session-based memory persisted in SQLite.
+Session-based memory persisted in SQLite for continuity across chats.
 
-Synthetic FHIR-compliant CSV data (20 records per table) seeded at startup.
+Synthetic tabular data generated in CSV format and loaded at startup.
 
-Metrics collection: requests, tool calls, cache hits, latency, and LLM token usage.
+Metrics collection including HTTP requests, tool calls, cache hits, latency, and LLM token usage.
 
-Frontend UI similar to ChatGPT with SSE streaming and live metrics dashboard.
+Frontend chat interface similar to ChatGPT with SSE streaming and a metrics dashboard.
 
 Tech Stack
 
 Backend
 
-FastAPI
- — API + SSE streaming
+FastAPI for API and SSE endpoints
 
-LangChain
- — routing & orchestration
+LangChain for intent routing and orchestration
 
-SQLite
- — lightweight DB for structured data, memory, sessions, metrics cache
+SQLite for structured data, sessions, and memory
 
-[FastMCP (custom lightweight)** — exposes DB tools (get_member, get_claim, etc.)
+Lightweight FastMCP-style server for DB tool access
 
-[OpenAI GPT-5 nano (via API)] — LLM inference
+OpenAI GPT-5 nano (via API) for LLM inference
 
 Frontend
 
-React
- + Vite
- — Chat UI + Metrics dashboard
+React with Vite for UI
 
-SSE (Server-Sent Events) — live streaming responses
-
-Admin login (admin/admin)
+SSE for live streaming responses
 
 Data
 
-Synthetic FHIR-based CSVs: members, providers, benefits, claims, clinical_notes, plus reference icd_codes, cpt_codes, benefit_categories.
+CSV files (20 records per table) representing members, providers, benefits, claims, and clinical notes
+
+Additional reference CSVs for ICD codes, CPT codes, and benefit categories
 
 Setting up Instructions
 Backend
 cd backend
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env   # set OPENAI_API_KEY; keep OPENAI_MODEL=gpt-5-nano
+cp .env.example .env   # set your OPENAI_API_KEY, keep OPENAI_MODEL=gpt-5-nano
 uvicorn backend.app:app --reload --port 8000
 
 Frontend
 cd frontend
 npm install
 npm run dev
-# open http://localhost:5173  (login: admin/admin)
+# open http://localhost:5173  (login with admin/admin)
 
-DB reseeding (from CSV)
+Reseeding the Database
+
+To reset and re-seed the database from CSV:
+
 python backend/scripts/reseed_from_csv.py
 
-📂 Folder Structure
+Folder Structure
 healthcare-callcenter-agent/
 ├── backend/
 │   ├── app.py                 # FastAPI entrypoint
 │   ├── agents/                # Member, Claims, Benefits, Clinical, Provider agents
 │   ├── db/
-│   │   ├── schema.sql         # Normalized schema (tabular, FHIR-style)
-│   │   ├── app.db             # SQLite DB
+│   │   ├── schema.sql         # Normalized schema
+│   │   ├── app.db             # SQLite DB file
 │   │   ├── ingest_synthetic.py# CSV ingestion pipeline
-│   │   └── init_db.py         # Schema init
-│   ├── data/                  # CSV datasets (20 rows each)
+│   │   └── init_db.py         # Schema initialization
+│   ├── data/                  # CSV datasets (20 records each)
 │   ├── utils/                 # Logging, guardrails, SSE helpers
 │   ├── router/                # LangChain router
-│   ├── mcp/                   # FastMCP-style server/client
+│   ├── mcp/                   # FastMCP server/client
 │   ├── observability/         # Metrics collection
 │   ├── logs/                  # app.log
 │   └── scripts/               # reseed_from_csv.py
 ├── frontend/
-│   ├── src/components/        # Chat, Metrics UI
+│   ├── src/components/        # Chat and Metrics UI
 │   ├── src/pages/             # Login, App shell
-│   └── vite.config.js         # Vite setup
+│   └── vite.config.js         # Vite configuration
 └── README.md
 
 Data Generation
 
-20 records per table, seeded from backend/data/.
+All data is stored as CSV in backend/data/
 
-FHIR-inspired structure:
+20 rows each for members, providers, benefits, claims, and clinical notes
 
-Members → Benefits → Claims → Clinical Notes
+Reference CSVs: ICD codes, CPT codes, benefit categories
 
-Providers linked to both claims & notes
+Data is loaded into normalized SQLite tables at startup
 
-Stored tabularly (not as JSON blobs).
-
-Seeded at startup if DB empty.
+Data relationships are maintained: members linked to benefits, claims, and notes, with providers referenced accordingly
 
 Memory Utilization
 
-Per-session memory stored in session_memory table.
+Each chat session has memory stored in the session_memory table
 
-Agents store/retrieve last-used IDs (member_id, claim_id, etc.).
+Agents use memory to recall context such as the last member ID
 
-Ensures continuity across a session (like “Show me benefits for the same member”).
+This enables multi-turn conversations without repeating identifiers
 
-Metrics & Observability
-Backend
+Metrics Page
 
-/metrics JSON endpoint
-Returns:
+Backend exposes /metrics endpoint with:
 
-http_requests_total
+HTTP request counts
 
-tool_call_*, tool_cache_hit_*
+Tool calls and cache hits
 
-tokens_input_total, tokens_output_total
+Token usage (input and output totals)
 
-Timers with count and avg_ms per operation
+Timer statistics (counts and average latency)
 
-Frontend Metrics Dashboard
-
-Live auto-refresh (2s)
-
-Displays:
+Frontend Metrics dashboard auto-refreshes and displays:
 
 HTTP requests
 
-Tool calls & cache hits
+Tool calls
+
+Cache hits
 
 Token usage (input → output)
 
-Timer averages (latency breakdowns)
+Timer breakdowns
 
 Example Queries
 
-“Show details for member M1000”
+Show details for member M1000
 
-“Benefits for member M1003”
+Benefits for member M1003
 
-“Summarize recent claims for member M1005”
+Summarize recent claims for member M1005
 
-“Any recent clinical notes for member M1004?”
+Any recent clinical notes for member M1004
 
-“Provider P2002 details”
-
-Future Improvements
-
-Add per-session token usage stats
-
-Time-series graphs for metrics (sparklines)
-
-Expand CSV to 100+ records with realistic coding (ICD/CPT)
+Provider P2002 details
